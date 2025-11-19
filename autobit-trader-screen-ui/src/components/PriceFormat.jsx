@@ -1,4 +1,3 @@
-// PriceFormat.tsx
 import React from "react";
 import { theme } from "../constants/theme-data";
 

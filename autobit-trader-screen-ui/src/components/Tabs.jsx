@@ -1,4 +1,3 @@
-// Tabs.tsx
 import React, { useState } from "react";
 import { theme } from "../constants/theme-data";
 import { tabs } from "../constants/tab-data";

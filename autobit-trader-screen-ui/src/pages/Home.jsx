@@ -1,4 +1,3 @@
-// Home.tsx
 import React from "react";
 import Tabs from "../components/Tabs";
 import PriceFormat from "../components/PriceFormat";
