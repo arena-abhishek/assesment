@@ -1,16 +1,85 @@
 # React + Vite
+# Trading Dashboard UI – React + Tailwind + GSAP
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive trading dashboard UI built with **React**, **Tailwind CSS**, **GSAP animations**, and **React Router**.  
+This project includes a modular layout system, bottom navigation, animated menu drawer, reusable components, and a mobile-first UI.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🔹 Core App Architecture
+- Modular folder structure  
+- Reusable `Layout` component for all pages  
+- Centralized theme system  
+- Clean React Router setup  
+- Mobile-friendly bottom navigation  
+- Side menu with GSAP slide animation  
 
-## React Compiler
+### 🔹 UI Components
+- Tabs with active/inactive states  
+- Price formatting component  
+- Animated bottom bar icons  
+- Fully responsive list items  
+- Dark UI theme  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔹 Animations
+- GSAP-based:
+  - Bottom nav item stagger animation
+  - Slide-in/out side menu
 
-## Expanding the ESLint configuration
+### 🔹 Pages
+- Home (with forex list + tabs)
+- Trade
+- History
+- Profile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Folder Structure
+
+src/
+├── components/
+│ ├── BottomNav.jsx
+│ ├── Header.jsx
+│ ├── PriceFormat.jsx
+│ ├── SideMenu.jsx
+│ └── Tabs.jsx
+├── constants/
+│ ├── theme-data.js
+│ ├── trade-list-data.js
+│ ├── menu-links-data.js
+│ └── tab-data.js
+├── layout/
+│ └── Layout.jsx
+├── pages/
+│ ├── Home.jsx
+│ ├── Trade.jsx
+│ ├── History.jsx
+│ └── Profile.jsx
+├── utils/
+│ └── gsap-animations.js
+├── App.jsx
+└── main.jsx
+
+
+---
+
+## 🛠️ Tech Stack
+
+- **React 19**
+- **Tailwind CSS 4**
+- **React Router DOM**
+- **GSAP**
+- **Lucide Icons**
+
+---
+
+## 📦 Installation
+
+```sh
+git clone https://github.com/arena-abhishek/assesment/tree/main/autobit-trader-screen-ui
+cd trading-dashboard-ui
+npm install
+npm run dev
+
+
+
