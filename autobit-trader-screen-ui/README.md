@@ -1,6 +1,9 @@
 # React + Vite
 # Trading Dashboard UI – React + Tailwind + GSAP
 
+## 🔗 Live Demo
+https://autobit-screen-ui.netlify.app/
+
 A responsive trading dashboard UI built with **React**, **Tailwind CSS**, **GSAP animations**, and **React Router**.  
 This project includes a modular layout system, bottom navigation, animated menu drawer, reusable components, and a mobile-first UI.
 
@@ -38,28 +41,27 @@ This project includes a modular layout system, bottom navigation, animated menu 
 
 src/
 ├── components/
-│ ├── BottomNav.jsx
-│ ├── Header.jsx
-│ ├── PriceFormat.jsx
-│ ├── SideMenu.jsx
-│ └── Tabs.jsx
+│   ├── BottomNav.jsx
+│   ├── Header.jsx
+│   ├── PriceFormat.jsx
+│   ├── SideMenu.jsx
+│   └── Tabs.jsx
 ├── constants/
-│ ├── theme-data.js
-│ ├── trade-list-data.js
-│ ├── menu-links-data.js
-│ └── tab-data.js
+│   ├── theme-data.js
+│   ├── trade-list-data.js
+│   ├── menu-links-data.js
+│   └── tab-data.js
 ├── layout/
-│ └── Layout.jsx
+│   └── Layout.jsx
 ├── pages/
-│ ├── Home.jsx
-│ ├── Trade.jsx
-│ ├── History.jsx
-│ └── Profile.jsx
+│   ├── Home.jsx
+│   ├── Trade.jsx
+│   ├── History.jsx
+│   └── Profile.jsx
 ├── utils/
-│ └── gsap-animations.js
+│   └── gsap-animations.js
 ├── App.jsx
 └── main.jsx
-
 
 ---
 
@@ -77,7 +79,7 @@ src/
 
 ```sh
 git clone https://github.com/arena-abhishek/assesment/tree/main/autobit-trader-screen-ui
-cd trading-dashboard-ui
+cd autobit-trader-screen-ui
 npm install
 npm run dev
 
