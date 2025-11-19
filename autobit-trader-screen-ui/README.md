@@ -38,7 +38,7 @@ This project includes a modular layout system, bottom navigation, animated menu 
 ---
 
 ## 📂 Folder Structure
-
+```
 src/
 ├── components/
 │   ├── BottomNav.jsx
@@ -62,7 +62,7 @@ src/
 │   └── gsap-animations.js
 ├── App.jsx
 └── main.jsx
-
+```
 
 ---
 
